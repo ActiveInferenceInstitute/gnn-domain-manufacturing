@@ -2,18 +2,27 @@
   "alt": "Graphical abstract. Where is an inspection worth the delay?. Gate passes: 96 rows all feasible; matched latent faults across all Predefined budget: mean total tardiness per mix ≤ 80.0. Independent, all 4 mixes: SPT 72.25 tardiness / 4.50 escaped per mix. Scope: Publish paired schedules sharing identical latent faults. The synthetic quality layer must stay separate from the benchmark’s processing times. Check sensitivity to correlated defects.",
   "category": "Industrial operations",
   "components": {
+    "scripts/check_evidence.py": "e7692b00f759649deff90bc6da4ecc9ead39d83926fffd0c864e7a8fa60cb2a6",
     "scripts/illustrate.py": "ab8c2eb6fe1b34679ebb71f5356ce0d434910f056100fa8f578f4cd90b7ffd60",
     "scripts/offline.py": "22aa90ea607491b6d07afab285ce9f5f5dd9e580a1dcdcc126ddc1b059ebe614",
     "scripts/register.py": "3e36ed78a29c9800b4d380e84d1001d2e9873161bbbcd0b8c10a0170b1fc28d8",
-    "scripts/check_evidence.py": "e7692b00f759649deff90bc6da4ecc9ead39d83926fffd0c864e7a8fa60cb2a6",
-    "tests/test_publication.py": "a0b3da7a5c3e1c05b00799277b77a16dceaa7e27bb70d517fc7151361a826b17"
+    "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722"
   },
+  "concept_doi": "10.5281/zenodo.25580538",
+  "conceptrecid": "25580538",
+  "doi": "10.5281/zenodo.25580539",
+  "doi_status": "10.5281/zenodo.25580539",
+  "github_release": "https://github.com/ActiveInferenceInstitute/gnn-domain-manufacturing/releases/tag/v2026.12.23",
   "heading": "Where is an inspection worth the delay?",
-  "release_status": "unreleased",
+  "publication_date": "2026-12-23",
+  "release_status": "published",
+  "release_tag": "v2026.12.23",
   "studies": [
     "Known schedule replay (development mix, independent scenario)",
     "Matched tardiness budget comparison"
   ],
   "title": "Manufacturing and quality control: where is an inspection worth the delay?",
-  "version": "2026.12.23"
+  "version": "2026.12.23",
+  "zenodo_record_id": "25580539",
+  "zenodo_record_url": "https://zenodo.org/records/25580539"
 }

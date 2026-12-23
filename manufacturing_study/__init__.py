@@ -1,1 +1,1 @@
-"""Local exploratory pilot for Deferred Study 21 (manufacturing and quality)."""
+"""Local exploratory pilot for GNN Research Study 21 (manufacturing and quality)."""

@@ -58,7 +58,7 @@ def sha256_value(value: Any) -> str:
 def collect_protocol() -> dict[str, Any]:
     return {
         "schema": "manufacturing-pilot-protocol/v1",
-        "study": "Deferred Study 21: Manufacturing and quality control",
+        "study": "GNN Research Study 21: Manufacturing and quality control",
         "date": "2026-12-22",
         "release_boundary": "Local exploratory synthetic two-machine flow-shop pilot only. No remote writes, publication, merge or deposit. No real quality-effect or factory performance claim. Synthetic quality layer is kept separate from pinned processing times.",
         "pinned_instance": {
@@ -356,7 +356,7 @@ def write_report(path: Path, analysis: dict[str, Any]) -> None:
     lines = [
         "# Manufacturing and quality control pilot",
         "",
-        "Local exploratory synthetic two-machine flow-shop pilot for Deferred Study 21. No remote write or public release occurred.",
+        "Local exploratory synthetic two-machine flow-shop pilot for GNN Research Study 21. No remote write or public release occurred.",
         "",
         "## Gate checks",
         "",
