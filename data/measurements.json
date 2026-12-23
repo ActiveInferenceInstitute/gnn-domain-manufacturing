@@ -6870,7 +6870,7 @@
     "protocol.json": "260249dec3cacbd6adef496f7b4ca76c1176dd4620d66893f8a0ccfb5fe671c4",
     "schedule-results.json": "0cc2de998c84a78be5aec19c6cd6d7096725c87b9b4dd74a116e6019a17683f9"
   },
-  "evidence_manifest_sha256": "5ffcdbc5b486729d6c7fc0d4bcf206c500808c606d5144e33b1ec97cef7ddbfc",
+  "evidence_manifest_sha256": "5bbde7d65dc5b6e17156780b1766e7b7509abcd01128cf7ebe2b323fd2672a90",
   "study": 21,
   "title": "Manufacturing and quality control"
 }

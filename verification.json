@@ -20,12 +20,12 @@
       "schedule-results.json": "0cc2de998c84a78be5aec19c6cd6d7096725c87b9b4dd74a116e6019a17683f9"
     },
     "manifest": "evidence/manifest.json",
-    "manifest_sha256": "5ffcdbc5b486729d6c7fc0d4bcf206c500808c606d5144e33b1ec97cef7ddbfc",
+    "manifest_sha256": "5bbde7d65dc5b6e17156780b1766e7b7509abcd01128cf7ebe2b323fd2672a90",
     "replay": {
       "command": "PYTHON=python3.13 sh run.sh verify",
       "evidence_files_checked": 5,
       "log": "verification/replay.log",
-      "log_sha256": "c28d953603c43c820e76308b55de5e69a687036aa0d83774c278099d07c26a1f",
+      "log_sha256": "d60a0e71dc06ec78f798e58f76532a35efd0f3485f41456593a637b6efccbb14",
       "ok": true,
       "replayed_files": 5
     },
@@ -84,7 +84,7 @@
   },
   "verification_logs_sha256": {
     "verification/check.log": "a1c5b8e9014e74ae94a696c9a2dbdd56d92be8a09a1b7f55f44807ea7822d27d",
-    "verification/replay.log": "c28d953603c43c820e76308b55de5e69a687036aa0d83774c278099d07c26a1f",
+    "verification/replay.log": "d60a0e71dc06ec78f798e58f76532a35efd0f3485f41456593a637b6efccbb14",
     "verification/study.log": "7caa4401c06e503912896d7d7b20e0323f9a1574f8220b7bf6628506fc910811",
     "verification/test-index.csv": "a877571b3c3b34397865a5fabd814dcbe9c56f6ac7de9b711b38dbfef8046875"
   },
