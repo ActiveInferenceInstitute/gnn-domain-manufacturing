@@ -1,0 +1,183 @@
+{
+  "title": "Manufacturing and quality control: where is an inspection worth the delay?",
+  "question": "Where is an inspection worth the delay?",
+  "slug": "manufacturing",
+  "category": "Industrial operations",
+  "headlines": [
+    "Gate passes: 96 rows all feasible; matched latent faults across all",
+    "Predefined budget: mean total tardiness per mix ≤ 80.0.",
+    "Independent, all 4 mixes: SPT 72.25 tardiness / 4.50 escaped per mix"
+  ],
+  "design": {
+    "data": "Four pinned synthetic nine-job two-machine permutation flow-shop mixes (mix 0 Two defect scenarios sharing the same batch-risk rotation `(0.15, 0.50, 0.80)`:",
+    "mechanism": "Infer machine condition and batch quality from durations, inspection results and downstream rework. Route, inspect or reschedule. Prefer timely completion and fewer escaped defects.",
+    "comparison": "Overlay a disclosed defect process on public scheduling instances. Compare periodic inspection, shortest-processing-time dispatch and a rolling optimizer. Hold out job mixes and score escaped defects at matched tardiness.",
+    "gate": "Proceed once a small instance replays two feasible schedules and compares escaped defects within a predefined tardiness budget. Defer real quality-effect claims until measured defect and rework records are available."
+  },
+  "gate_lines": [
+    "all_schedules_feasible: True",
+    "correlated_defect_sensitivity_present: True",
+    "matched_faults_on_known_trial: True",
+    "matched_latent_faults_across_policies: True",
+    "matched_tardiness_comparison_computed: True",
+    "pilot_gate_satisfied: True",
+    "rows: 96"
+  ],
+  "footer": "Publish paired schedules sharing identical latent faults. The synthetic quality layer must stay separate from the benchmark’s processing times. Check sensitivity to correlated defects.",
+  "alt": "Graphical abstract. Where is an inspection worth the delay?. Gate passes: 96 rows all feasible; matched latent faults across all Predefined budget: mean total tardiness per mix ≤ 80.0. Independent, all 4 mixes: SPT 72.25 tardiness / 4.50 escaped per mix. Scope: Publish paired schedules sharing identical latent faults. The synthetic quality layer must stay separate from the benchmark’s processing times. Check sensitivity to correlated defects.",
+  "primary": {
+    "heading": "Known schedule replay (development mix, independent scenario)",
+    "header": [
+      "Schedule",
+      "Feasible",
+      "Tardiness",
+      "Inspections",
+      "Caught",
+      "Escaped",
+      "Latent"
+    ],
+    "rows": [
+      [
+        "spt_dispatch",
+        "True",
+        "91",
+        "0",
+        "0",
+        "5",
+        "5"
+      ],
+      [
+        "periodic_k2",
+        "True",
+        "117",
+        "5",
+        "3",
+        "2",
+        "5"
+      ]
+    ]
+  },
+  "secondary": {
+    "heading": "Matched tardiness budget comparison",
+    "header": [
+      "Scenario",
+      "Split",
+      "Family",
+      "Within-budget best",
+      "Mean tardiness",
+      "Mean escaped/mix",
+      "Mean inspections"
+    ],
+    "rows": [
+      [
+        "independent",
+        "all mixes",
+        "spt_dispatch",
+        "spt_dispatch",
+        "72.25",
+        "4.50",
+        "0.00"
+      ],
+      [
+        "independent",
+        "all mixes",
+        "periodic_inspection",
+        "none within budget (lowest periodic_k2)",
+        "91.25",
+        "2.25",
+        "5.00"
+      ],
+      [
+        "independent",
+        "all mixes",
+        "rolling_risk_aware",
+        "rolling_mu_0.1",
+        "78.50",
+        "0.75",
+        "7.00"
+      ],
+      [
+        "independent",
+        "held-out mixes",
+        "spt_dispatch",
+        "spt_dispatch",
+        "66.00",
+        "4.33",
+        "0.00"
+      ],
+      [
+        "independent",
+        "held-out mixes",
+        "periodic_inspection",
+        "none within budget (lowest periodic_k2)",
+        "82.67",
+        "2.33",
+        "5.00"
+      ],
+      [
+        "independent",
+        "held-out mixes",
+        "rolling_risk_aware",
+        "rolling_mu_0.1",
+        "75.00",
+        "1.00",
+        "7.00"
+      ],
+      [
+        "batch_correlated",
+        "all mixes",
+        "spt_dispatch",
+        "spt_dispatch",
+        "72.25",
+        "3.00",
+        "0.00"
+      ],
+      [
+        "batch_correlated",
+        "all mixes",
+        "periodic_inspection",
+        "none within budget (lowest periodic_k2)",
+        "87.25",
+        "1.50",
+        "5.00"
+      ],
+      [
+        "batch_correlated",
+        "all mixes",
+        "rolling_risk_aware",
+        "rolling_mu_0.2",
+        "75.50",
+        "0.50",
+        "6.50"
+      ],
+      [
+        "batch_correlated",
+        "held-out mixes",
+        "spt_dispatch",
+        "spt_dispatch",
+        "66.00",
+        "4.00",
+        "0.00"
+      ],
+      [
+        "batch_correlated",
+        "held-out mixes",
+        "periodic_inspection",
+        "none within budget (lowest periodic_k2)",
+        "82.67",
+        "2.00",
+        "5.00"
+      ],
+      [
+        "batch_correlated",
+        "held-out mixes",
+        "rolling_risk_aware",
+        "rolling_mu_0.05",
+        "73.67",
+        "0.67",
+        "8.33"
+      ]
+    ]
+  },
+  "short": "manufacturing"
+}

@@ -1,0 +1,12 @@
+test_matched_faults_and_escaped_accounting (test_core.ManufacturingCoreTests.test_matched_faults_and_escaped_accounting) ... ok
+test_pinned_instance_layers_and_reproducibility (test_core.ManufacturingCoreTests.test_pinned_instance_layers_and_reproducibility) ... ok
+test_rolling_policy_deterministic_and_risk_updates (test_core.ManufacturingCoreTests.test_rolling_policy_deterministic_and_risk_updates) ... ok
+test_spt_and_periodic_inspection_counts (test_core.ManufacturingCoreTests.test_spt_and_periodic_inspection_counts) ... ok
+test_validator_accepts_known_schedules_and_rejects_tampering (test_core.ManufacturingCoreTests.test_validator_accepts_known_schedules_and_rejects_tampering) ... ok
+test_generate_and_verify_evidence (test_study.ManufacturingStudyTests.test_generate_and_verify_evidence) ... ok
+test_protocol_declares_separated_layers_and_budget (test_study.ManufacturingStudyTests.test_protocol_declares_separated_layers_and_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.096s
+
+OK
