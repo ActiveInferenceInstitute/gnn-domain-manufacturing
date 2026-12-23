@@ -63,5 +63,5 @@
   },
   "release_boundary": "Local exploratory synthetic two-machine flow-shop pilot only. No remote writes, publication, merge or deposit. No real quality-effect or factory performance claim. Synthetic quality layer is kept separate from pinned processing times.",
   "schema": "manufacturing-pilot-protocol/v1",
-  "study": "Deferred Study 21: Manufacturing and quality control"
+  "study": "GNN Research Study 21: Manufacturing and quality control"
 }

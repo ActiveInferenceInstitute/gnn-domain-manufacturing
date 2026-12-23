@@ -21,7 +21,7 @@
   tardiness). Inspecting every job catches all defects but costs 94.00 / 88.00
   tardiness. Correlation changes which rolling mu is best and slightly lowers
   within-budget escapes.
-- **Deferred:** public job-shop benchmark instances, measured defect/rework
+- **Out of scope:** public job-shop benchmark instances, measured defect/rework
   records, parallel stations, multi-stage rework, noisy inspection, multiple
   correlated batch shocks, adaptive due dates.
 - **Boundary:** synthetic protocol only; no remote/public/archive action; prior

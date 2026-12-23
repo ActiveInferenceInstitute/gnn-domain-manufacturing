@@ -4,34 +4,33 @@
     "sha256": "5ad430a0a0630c1970455a762f6aa76bd01e7a2795d44c41aa9b5de1195b6e0e"
   },
   "code_files_sha256": {
-    "manufacturing_study/__init__.py": "cab1bd19e33598bb26df014dd54be8e7bee1eb56486f8e2e962f3089733f3de1",
+    "manufacturing_study/__init__.py": "a06db7c61c67de1e23c0fdad373e6cd7c232ceffbe467f25fddadac542497edf",
     "manufacturing_study/core.py": "d1285757e2eeff5d9383b8871c8e3fda8afe6032ddf09f1366452956a7223eae",
-    "manufacturing_study/study.py": "8c644fe8e8ab727a6b12f8b1558ac5cc85cb6f4aa820d65ecff2f180268d5ff4",
-    "run.sh": "d31d1b59547dcad469ff48299c39e5714a4b51dc73d8b1fab0ac0fd0e257f7f4",
+    "manufacturing_study/study.py": "10609a980fe2d1587c81b7a8111613c89a5bee9b4d2e83615ace7cf8d0aa1803",
+    "run.sh": "6d4f2c96ad5261d9cf731a96e9d10bda93449f47ebdc439cbf134314358801b0",
     "tests/test_core.py": "45ec4043c245ffd4377ff05280d9e2e426582bbcc1c6f39aefb7b25074f89ee5",
     "tests/test_study.py": "4d234c75ba6ff4d8400c7fb2366a75509019f91ef2c7d98f73e47d26af212519"
   },
-  "deferred_rank": 21,
   "evidence": {
     "files_sha256": {
       "analysis.json": "5ad430a0a0630c1970455a762f6aa76bd01e7a2795d44c41aa9b5de1195b6e0e",
       "instance.json": "be292b8e11e59017d67a8acf0505c40b09d3fe71bdfe2832beeea92ea739b31d",
-      "protocol.json": "253cae10c4d93f840b2fcf21f361c3ced6e6cc27f3ae703d3f471d1e514cab5a",
-      "report.md": "c8cbf10905f919a37fe1cb63cebb76d56ebc89f4548e52e71c34e452496125ba",
+      "protocol.json": "260249dec3cacbd6adef496f7b4ca76c1176dd4620d66893f8a0ccfb5fe671c4",
+      "report.md": "306d44136ac35d5d701b66eb1bf73b7cb2475b8050fed82bf728de33c2180f05",
       "schedule-results.json": "0cc2de998c84a78be5aec19c6cd6d7096725c87b9b4dd74a116e6019a17683f9"
     },
     "manifest": "evidence/manifest.json",
-    "manifest_sha256": "a4f32b9537fdbbf52da55605660ce5a51bcc3dcce021a40b50e3bd0439e33364",
+    "manifest_sha256": "5ffcdbc5b486729d6c7fc0d4bcf206c500808c606d5144e33b1ec97cef7ddbfc",
     "replay": {
       "command": "PYTHON=python3.13 sh run.sh verify",
       "evidence_files_checked": 5,
       "log": "verification/replay.log",
-      "log_sha256": "4e9e84ba5196693f42873b28162319dd18b6becbabc035e749ddcf322aee1afb",
+      "log_sha256": "c28d953603c43c820e76308b55de5e69a687036aa0d83774c278099d07c26a1f",
       "ok": true,
       "replayed_files": 5
     },
     "study_run_log": "verification/study.log",
-    "study_run_log_sha256": "836d97d902c0dfbbfebf905daeb8d7a67560b790bde7738c4542b1d80ca6fb0c"
+    "study_run_log_sha256": "7caa4401c06e503912896d7d7b20e0323f9a1574f8220b7bf6628506fc910811"
   },
   "gate_checks": {
     "all_schedules_feasible": true,
@@ -50,10 +49,10 @@
     "within_budget_candidates_exist": true
   },
   "id": "21",
-  "name": "gnn-deferred-21-manufacturing",
+  "name": "gnn-domain-manufacturing",
   "protocol": {
     "file": "evidence/protocol.json",
-    "sha256": "253cae10c4d93f840b2fcf21f361c3ced6e6cc27f3ae703d3f471d1e514cab5a"
+    "sha256": "260249dec3cacbd6adef496f7b4ca76c1176dd4620d66893f8a0ccfb5fe671c4"
   },
   "python": "3.13.18",
   "release": {
@@ -63,12 +62,13 @@
     "state": "local exploratory candidate, unreleased",
     "uploaded": false
   },
-  "schema": "gnn-deferred-study-verification/v1",
+  "research_rank": 21,
+  "schema": "gnn-research-study-verification/v1",
   "stage": "exploratory-local-pilot",
   "study_metadata": {
     "date": "2026-12-22",
     "release_boundary": "Local exploratory synthetic two-machine flow-shop pilot only. No remote writes, publication, merge or deposit. No real quality-effect or factory performance claim. Synthetic quality layer is kept separate from pinned processing times.",
-    "study": "Deferred Study 21: Manufacturing and quality control"
+    "study": "GNN Research Study 21: Manufacturing and quality control"
   },
   "test_runs": {
     "Python 3.13.18": {
@@ -84,8 +84,8 @@
   },
   "verification_logs_sha256": {
     "verification/check.log": "a1c5b8e9014e74ae94a696c9a2dbdd56d92be8a09a1b7f55f44807ea7822d27d",
-    "verification/replay.log": "4e9e84ba5196693f42873b28162319dd18b6becbabc035e749ddcf322aee1afb",
-    "verification/study.log": "836d97d902c0dfbbfebf905daeb8d7a67560b790bde7738c4542b1d80ca6fb0c",
+    "verification/replay.log": "c28d953603c43c820e76308b55de5e69a687036aa0d83774c278099d07c26a1f",
+    "verification/study.log": "7caa4401c06e503912896d7d7b20e0323f9a1574f8220b7bf6628506fc910811",
     "verification/test-index.csv": "a877571b3c3b34397865a5fabd814dcbe9c56f6ac7de9b711b38dbfef8046875"
   },
   "verified_utc": "2026-12-23T03:14:42+00:00"

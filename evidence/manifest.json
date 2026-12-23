@@ -1,10 +1,11 @@
 {
   "code_files": {
-    "manufacturing_study/__init__.py": "cab1bd19e33598bb26df014dd54be8e7bee1eb56486f8e2e962f3089733f3de1",
+    "manufacturing_study/__init__.py": "a06db7c61c67de1e23c0fdad373e6cd7c232ceffbe467f25fddadac542497edf",
     "manufacturing_study/core.py": "d1285757e2eeff5d9383b8871c8e3fda8afe6032ddf09f1366452956a7223eae",
-    "manufacturing_study/study.py": "8c644fe8e8ab727a6b12f8b1558ac5cc85cb6f4aa820d65ecff2f180268d5ff4",
+    "manufacturing_study/study.py": "10609a980fe2d1587c81b7a8111613c89a5bee9b4d2e83615ace7cf8d0aa1803",
     "run.sh": "6d4f2c96ad5261d9cf731a96e9d10bda93449f47ebdc439cbf134314358801b0",
     "tests/test_core.py": "45ec4043c245ffd4377ff05280d9e2e426582bbcc1c6f39aefb7b25074f89ee5",
+    "tests/test_publication.py": "a0b3da7a5c3e1c05b00799277b77a16dceaa7e27bb70d517fc7151361a826b17",
     "tests/test_study.py": "4d234c75ba6ff4d8400c7fb2366a75509019f91ef2c7d98f73e47d26af212519"
   },
   "created_by": "manufacturing_study.study",
@@ -18,12 +19,12 @@
       "sha256": "be292b8e11e59017d67a8acf0505c40b09d3fe71bdfe2832beeea92ea739b31d"
     },
     "protocol.json": {
-      "bytes": 3867,
-      "sha256": "253cae10c4d93f840b2fcf21f361c3ced6e6cc27f3ae703d3f471d1e514cab5a"
+      "bytes": 3871,
+      "sha256": "260249dec3cacbd6adef496f7b4ca76c1176dd4620d66893f8a0ccfb5fe671c4"
     },
     "report.md": {
-      "bytes": 4494,
-      "sha256": "c8cbf10905f919a37fe1cb63cebb76d56ebc89f4548e52e71c34e452496125ba"
+      "bytes": 4498,
+      "sha256": "306d44136ac35d5d701b66eb1bf73b7cb2475b8050fed82bf728de33c2180f05"
     },
     "schedule-results.json": {
       "bytes": 68786,
