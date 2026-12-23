@@ -1,0 +1,680 @@
+{
+  "certificate": {
+    "fault_certificate": {
+      "mix0": {
+        "defect_process_sha256": "a73037909f0b48e07d270260b0f2e937e1de81462d43d6ed236d564db9c583ac",
+        "latent_counts": {
+          "batch_correlated": 0,
+          "independent": 5
+        },
+        "latent_defects": {
+          "batch_correlated": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "independent": [
+            false,
+            true,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        "processing_sha256": "3e12e0390b620ee71ae3a28012afcd26efe6b044312a4dde57a41a9beaf5da15",
+        "split": "development"
+      },
+      "mix1": {
+        "defect_process_sha256": "442b7d8c1aed5aacceff22666e4f44e5fc33226337f5299aa79518589c774b34",
+        "latent_counts": {
+          "batch_correlated": 3,
+          "independent": 5
+        },
+        "latent_defects": {
+          "batch_correlated": [
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "independent": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ]
+        },
+        "processing_sha256": "eaaac2fa588027f2b9c2656cd88f0e1ce26a96e4d0e5a203965c5bec5c4b67c7",
+        "split": "held_out"
+      },
+      "mix2": {
+        "defect_process_sha256": "d8287217d574f4ed92940d883c139166901225bab5ce1a2ed8767c6321858894",
+        "latent_counts": {
+          "batch_correlated": 6,
+          "independent": 4
+        },
+        "latent_defects": {
+          "batch_correlated": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          "independent": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false
+          ]
+        },
+        "processing_sha256": "b367b7408a04afe10e098242ee5a4ed4914a2ae5b80bf3b0395e10195f0391fc",
+        "split": "held_out"
+      },
+      "mix3": {
+        "defect_process_sha256": "e90960d8f415ce1b79d6a51b09d31137642323df3f7cc50b67a3ef48b8ddba78",
+        "latent_counts": {
+          "batch_correlated": 3,
+          "independent": 4
+        },
+        "latent_defects": {
+          "batch_correlated": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          "independent": [
+            false,
+            false,
+            false,
+            true,
+            false,
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        "processing_sha256": "1615b803734db6fdadc3a9cac3be143adef4e773e782b05ef15f502b1a59c368",
+        "split": "held_out"
+      }
+    },
+    "fault_certificate_sha256": "e84dbe326e940baf0d266840243b2ad56ae11606d6bff8389749585193ee6652",
+    "processing_layer_separate": true
+  },
+  "instances": [
+    {
+      "defect_process": {
+        "batch_risks": [
+          0.15,
+          0.5,
+          0.8
+        ],
+        "draws": {
+          "batch_uniform": [
+            0.20735536349715933,
+            0.5952406172772522,
+            0.9340288771076868
+          ],
+          "job_uniform": [
+            0.15646559033370977,
+            0.051471079962091215,
+            0.8074478279536385,
+            0.7374278352257493,
+            0.39246343640245074,
+            0.13371128250534003,
+            0.37066558099623037,
+            0.7178104277777143,
+            0.8058912344395633
+          ]
+        },
+        "latent_defects": {
+          "batch_correlated": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "independent": [
+            false,
+            true,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        "note": "latent fault draws are separate from processing times/due dates and identical across all policies",
+        "scenarios": [
+          "independent",
+          "batch_correlated"
+        ]
+      },
+      "mix": 0,
+      "processing": {
+        "jobs": [
+          {
+            "batch_id": "M0-B0",
+            "batch_index": 0,
+            "due": 33,
+            "job_id": 0,
+            "p1": 2,
+            "p2": 8
+          },
+          {
+            "batch_id": "M0-B0",
+            "batch_index": 0,
+            "due": 34,
+            "job_id": 1,
+            "p1": 6,
+            "p2": 8
+          },
+          {
+            "batch_id": "M0-B0",
+            "batch_index": 0,
+            "due": 34,
+            "job_id": 2,
+            "p1": 8,
+            "p2": 6
+          },
+          {
+            "batch_id": "M0-B1",
+            "batch_index": 1,
+            "due": 29,
+            "job_id": 3,
+            "p1": 3,
+            "p2": 4
+          },
+          {
+            "batch_id": "M0-B1",
+            "batch_index": 1,
+            "due": 34,
+            "job_id": 4,
+            "p1": 2,
+            "p2": 5
+          },
+          {
+            "batch_id": "M0-B1",
+            "batch_index": 1,
+            "due": 34,
+            "job_id": 5,
+            "p1": 8,
+            "p2": 9
+          },
+          {
+            "batch_id": "M0-B2",
+            "batch_index": 2,
+            "due": 36,
+            "job_id": 6,
+            "p1": 5,
+            "p2": 9
+          },
+          {
+            "batch_id": "M0-B2",
+            "batch_index": 2,
+            "due": 32,
+            "job_id": 7,
+            "p1": 3,
+            "p2": 9
+          },
+          {
+            "batch_id": "M0-B2",
+            "batch_index": 2,
+            "due": 37,
+            "job_id": 8,
+            "p1": 4,
+            "p2": 9
+          }
+        ]
+      },
+      "split": "development"
+    },
+    {
+      "defect_process": {
+        "batch_risks": [
+          0.5,
+          0.8,
+          0.15
+        ],
+        "draws": {
+          "batch_uniform": [
+            0.9178826989654392,
+            0.05189505081918211,
+            0.36861852052266764
+          ],
+          "job_uniform": [
+            0.7280138344725354,
+            0.42113194850770075,
+            0.14818505039255137,
+            0.6238649229495855,
+            0.030365111121534172,
+            0.09311673228323569,
+            0.4947176909894002,
+            0.5473583797759958,
+            0.5270049075996106
+          ]
+        },
+        "latent_defects": {
+          "batch_correlated": [
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "independent": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ]
+        },
+        "note": "latent fault draws are separate from processing times/due dates and identical across all policies",
+        "scenarios": [
+          "independent",
+          "batch_correlated"
+        ]
+      },
+      "mix": 1,
+      "processing": {
+        "jobs": [
+          {
+            "batch_id": "M1-B0",
+            "batch_index": 0,
+            "due": 34,
+            "job_id": 0,
+            "p1": 6,
+            "p2": 8
+          },
+          {
+            "batch_id": "M1-B0",
+            "batch_index": 0,
+            "due": 37,
+            "job_id": 1,
+            "p1": 4,
+            "p2": 9
+          },
+          {
+            "batch_id": "M1-B0",
+            "batch_index": 0,
+            "due": 38,
+            "job_id": 2,
+            "p1": 8,
+            "p2": 9
+          },
+          {
+            "batch_id": "M1-B1",
+            "batch_index": 1,
+            "due": 30,
+            "job_id": 3,
+            "p1": 2,
+            "p2": 6
+          },
+          {
+            "batch_id": "M1-B1",
+            "batch_index": 1,
+            "due": 32,
+            "job_id": 4,
+            "p1": 6,
+            "p2": 5
+          },
+          {
+            "batch_id": "M1-B1",
+            "batch_index": 1,
+            "due": 31,
+            "job_id": 5,
+            "p1": 3,
+            "p2": 7
+          },
+          {
+            "batch_id": "M1-B2",
+            "batch_index": 2,
+            "due": 34,
+            "job_id": 6,
+            "p1": 7,
+            "p2": 8
+          },
+          {
+            "batch_id": "M1-B2",
+            "batch_index": 2,
+            "due": 33,
+            "job_id": 7,
+            "p1": 8,
+            "p2": 3
+          },
+          {
+            "batch_id": "M1-B2",
+            "batch_index": 2,
+            "due": 35,
+            "job_id": 8,
+            "p1": 5,
+            "p2": 9
+          }
+        ]
+      },
+      "split": "held_out"
+    },
+    {
+      "defect_process": {
+        "batch_risks": [
+          0.8,
+          0.15,
+          0.5
+        ],
+        "draws": {
+          "batch_uniform": [
+            0.47786052489355557,
+            0.8827510448755681,
+            0.128459504587927
+          ],
+          "job_uniform": [
+            0.03364225682137645,
+            0.6231259402632466,
+            0.4829616663380115,
+            0.6063044533265405,
+            0.28827009807638004,
+            0.8228823456960422,
+            0.33205841006714887,
+            0.9590363508441975,
+            0.6413420671396775
+          ]
+        },
+        "latent_defects": {
+          "batch_correlated": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          "independent": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false
+          ]
+        },
+        "note": "latent fault draws are separate from processing times/due dates and identical across all policies",
+        "scenarios": [
+          "independent",
+          "batch_correlated"
+        ]
+      },
+      "mix": 2,
+      "processing": {
+        "jobs": [
+          {
+            "batch_id": "M2-B0",
+            "batch_index": 0,
+            "due": 33,
+            "job_id": 0,
+            "p1": 3,
+            "p2": 7
+          },
+          {
+            "batch_id": "M2-B0",
+            "batch_index": 0,
+            "due": 33,
+            "job_id": 1,
+            "p1": 3,
+            "p2": 9
+          },
+          {
+            "batch_id": "M2-B0",
+            "batch_index": 0,
+            "due": 31,
+            "job_id": 2,
+            "p1": 2,
+            "p2": 5
+          },
+          {
+            "batch_id": "M2-B1",
+            "batch_index": 1,
+            "due": 33,
+            "job_id": 3,
+            "p1": 3,
+            "p2": 8
+          },
+          {
+            "batch_id": "M2-B1",
+            "batch_index": 1,
+            "due": 29,
+            "job_id": 4,
+            "p1": 4,
+            "p2": 5
+          },
+          {
+            "batch_id": "M2-B1",
+            "batch_index": 1,
+            "due": 34,
+            "job_id": 5,
+            "p1": 7,
+            "p2": 6
+          },
+          {
+            "batch_id": "M2-B2",
+            "batch_index": 2,
+            "due": 34,
+            "job_id": 6,
+            "p1": 5,
+            "p2": 7
+          },
+          {
+            "batch_id": "M2-B2",
+            "batch_index": 2,
+            "due": 25,
+            "job_id": 7,
+            "p1": 4,
+            "p2": 3
+          },
+          {
+            "batch_id": "M2-B2",
+            "batch_index": 2,
+            "due": 35,
+            "job_id": 8,
+            "p1": 8,
+            "p2": 9
+          }
+        ]
+      },
+      "split": "held_out"
+    },
+    {
+      "defect_process": {
+        "batch_risks": [
+          0.15,
+          0.5,
+          0.8
+        ],
+        "draws": {
+          "batch_uniform": [
+            0.31201020167813054,
+            0.7431555052179247,
+            0.41702237404487996
+          ],
+          "job_uniform": [
+            0.5363428179520747,
+            0.22778397020901564,
+            0.724649614054171,
+            0.10287763309327802,
+            0.94525364687411,
+            0.008248623598613003,
+            0.6668942175940805,
+            0.422989818299062,
+            0.8092576911162387
+          ]
+        },
+        "latent_defects": {
+          "batch_correlated": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          "independent": [
+            false,
+            false,
+            false,
+            true,
+            false,
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        "note": "latent fault draws are separate from processing times/due dates and identical across all policies",
+        "scenarios": [
+          "independent",
+          "batch_correlated"
+        ]
+      },
+      "mix": 3,
+      "processing": {
+        "jobs": [
+          {
+            "batch_id": "M3-B0",
+            "batch_index": 0,
+            "due": 37,
+            "job_id": 0,
+            "p1": 7,
+            "p2": 7
+          },
+          {
+            "batch_id": "M3-B0",
+            "batch_index": 0,
+            "due": 34,
+            "job_id": 1,
+            "p1": 7,
+            "p2": 6
+          },
+          {
+            "batch_id": "M3-B0",
+            "batch_index": 0,
+            "due": 27,
+            "job_id": 2,
+            "p1": 2,
+            "p2": 3
+          },
+          {
+            "batch_id": "M3-B1",
+            "batch_index": 1,
+            "due": 31,
+            "job_id": 3,
+            "p1": 6,
+            "p2": 8
+          },
+          {
+            "batch_id": "M3-B1",
+            "batch_index": 1,
+            "due": 32,
+            "job_id": 4,
+            "p1": 7,
+            "p2": 9
+          },
+          {
+            "batch_id": "M3-B1",
+            "batch_index": 1,
+            "due": 31,
+            "job_id": 5,
+            "p1": 8,
+            "p2": 6
+          },
+          {
+            "batch_id": "M3-B2",
+            "batch_index": 2,
+            "due": 29,
+            "job_id": 6,
+            "p1": 4,
+            "p2": 4
+          },
+          {
+            "batch_id": "M3-B2",
+            "batch_index": 2,
+            "due": 36,
+            "job_id": 7,
+            "p1": 7,
+            "p2": 5
+          },
+          {
+            "batch_id": "M3-B2",
+            "batch_index": 2,
+            "due": 28,
+            "job_id": 8,
+            "p1": 4,
+            "p2": 4
+          }
+        ]
+      },
+      "split": "held_out"
+    }
+  ],
+  "note": "Pinned synthetic two-machine flow shop with a separate hidden batch-defect layer. All policies share identical latent faults per mix/scenario.",
+  "schema": "manufacturing-pilot-instance/v1"
+}

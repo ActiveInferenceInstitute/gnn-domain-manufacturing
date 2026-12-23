@@ -1,0 +1,1620 @@
+{
+  "by_scenario": {
+    "batch_correlated": {
+      "configs": {
+        "periodic_k1": {
+          "all": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 27.0,
+            "mean_inspections": 9.0,
+            "mean_makespan": 67.75,
+            "mean_total_tardiness": 88.0,
+            "n_mixes": 4,
+            "total_caught": 12,
+            "total_escaped": 0,
+            "total_latent_defects": 12
+          },
+          "development": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 18.0,
+            "mean_inspections": 9.0,
+            "mean_makespan": 71.0,
+            "mean_total_tardiness": 101.0,
+            "n_mixes": 1,
+            "total_caught": 0,
+            "total_escaped": 0,
+            "total_latent_defects": 0
+          },
+          "family": "periodic_inspection",
+          "held_out": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 30.0,
+            "mean_inspections": 9.0,
+            "mean_makespan": 66.666666667,
+            "mean_total_tardiness": 83.666666667,
+            "n_mixes": 3,
+            "total_caught": 12,
+            "total_escaped": 0,
+            "total_latent_defects": 12
+          },
+          "parameter": 1,
+          "policy": "periodic_inspection"
+        },
+        "periodic_k2": {
+          "all": {
+            "mean_escaped_per_mix": 1.5,
+            "mean_inspection_delay": 14.5,
+            "mean_inspections": 5.0,
+            "mean_makespan": 67.75,
+            "mean_total_tardiness": 87.25,
+            "n_mixes": 4,
+            "total_caught": 6,
+            "total_escaped": 6,
+            "total_latent_defects": 12
+          },
+          "development": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 10.0,
+            "mean_inspections": 5.0,
+            "mean_makespan": 71.0,
+            "mean_total_tardiness": 101.0,
+            "n_mixes": 1,
+            "total_caught": 0,
+            "total_escaped": 0,
+            "total_latent_defects": 0
+          },
+          "family": "periodic_inspection",
+          "held_out": {
+            "mean_escaped_per_mix": 2.0,
+            "mean_inspection_delay": 16.0,
+            "mean_inspections": 5.0,
+            "mean_makespan": 66.666666667,
+            "mean_total_tardiness": 82.666666667,
+            "n_mixes": 3,
+            "total_caught": 6,
+            "total_escaped": 6,
+            "total_latent_defects": 12
+          },
+          "parameter": 2,
+          "policy": "periodic_inspection"
+        },
+        "periodic_k3": {
+          "all": {
+            "mean_escaped_per_mix": 1.75,
+            "mean_inspection_delay": 9.75,
+            "mean_inspections": 3.0,
+            "mean_makespan": 67.75,
+            "mean_total_tardiness": 88.0,
+            "n_mixes": 4,
+            "total_caught": 5,
+            "total_escaped": 7,
+            "total_latent_defects": 12
+          },
+          "development": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 6.0,
+            "mean_inspections": 3.0,
+            "mean_makespan": 71.0,
+            "mean_total_tardiness": 101.0,
+            "n_mixes": 1,
+            "total_caught": 0,
+            "total_escaped": 0,
+            "total_latent_defects": 0
+          },
+          "family": "periodic_inspection",
+          "held_out": {
+            "mean_escaped_per_mix": 2.333333333,
+            "mean_inspection_delay": 11.0,
+            "mean_inspections": 3.0,
+            "mean_makespan": 66.666666667,
+            "mean_total_tardiness": 83.666666667,
+            "n_mixes": 3,
+            "total_caught": 5,
+            "total_escaped": 7,
+            "total_latent_defects": 12
+          },
+          "parameter": 3,
+          "policy": "periodic_inspection"
+        },
+        "periodic_k4": {
+          "all": {
+            "mean_escaped_per_mix": 2.25,
+            "mean_inspection_delay": 8.25,
+            "mean_inspections": 3.0,
+            "mean_makespan": 67.75,
+            "mean_total_tardiness": 87.25,
+            "n_mixes": 4,
+            "total_caught": 3,
+            "total_escaped": 9,
+            "total_latent_defects": 12
+          },
+          "development": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 6.0,
+            "mean_inspections": 3.0,
+            "mean_makespan": 71.0,
+            "mean_total_tardiness": 101.0,
+            "n_mixes": 1,
+            "total_caught": 0,
+            "total_escaped": 0,
+            "total_latent_defects": 0
+          },
+          "family": "periodic_inspection",
+          "held_out": {
+            "mean_escaped_per_mix": 3.0,
+            "mean_inspection_delay": 9.0,
+            "mean_inspections": 3.0,
+            "mean_makespan": 66.666666667,
+            "mean_total_tardiness": 82.666666667,
+            "n_mixes": 3,
+            "total_caught": 3,
+            "total_escaped": 9,
+            "total_latent_defects": 12
+          },
+          "parameter": 4,
+          "policy": "periodic_inspection"
+        },
+        "rolling_mu_0.0": {
+          "all": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 27.0,
+            "mean_inspections": 9.0,
+            "mean_makespan": 67.75,
+            "mean_total_tardiness": 88.25,
+            "n_mixes": 4,
+            "total_caught": 12,
+            "total_escaped": 0,
+            "total_latent_defects": 12
+          },
+          "development": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 18.0,
+            "mean_inspections": 9.0,
+            "mean_makespan": 71.0,
+            "mean_total_tardiness": 92.0,
+            "n_mixes": 1,
+            "total_caught": 0,
+            "total_escaped": 0,
+            "total_latent_defects": 0
+          },
+          "family": "rolling_risk_aware",
+          "held_out": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 30.0,
+            "mean_inspections": 9.0,
+            "mean_makespan": 66.666666667,
+            "mean_total_tardiness": 87.0,
+            "n_mixes": 3,
+            "total_caught": 12,
+            "total_escaped": 0,
+            "total_latent_defects": 12
+          },
+          "parameter": 0.0,
+          "policy": "rolling_risk_aware"
+        },
+        "rolling_mu_0.02": {
+          "all": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 27.0,
+            "mean_inspections": 9.0,
+            "mean_makespan": 67.75,
+            "mean_total_tardiness": 88.25,
+            "n_mixes": 4,
+            "total_caught": 12,
+            "total_escaped": 0,
+            "total_latent_defects": 12
+          },
+          "development": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 18.0,
+            "mean_inspections": 9.0,
+            "mean_makespan": 71.0,
+            "mean_total_tardiness": 92.0,
+            "n_mixes": 1,
+            "total_caught": 0,
+            "total_escaped": 0,
+            "total_latent_defects": 0
+          },
+          "family": "rolling_risk_aware",
+          "held_out": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 30.0,
+            "mean_inspections": 9.0,
+            "mean_makespan": 66.666666667,
+            "mean_total_tardiness": 87.0,
+            "n_mixes": 3,
+            "total_caught": 12,
+            "total_escaped": 0,
+            "total_latent_defects": 12
+          },
+          "parameter": 0.02,
+          "policy": "rolling_risk_aware"
+        },
+        "rolling_mu_0.05": {
+          "all": {
+            "mean_escaped_per_mix": 0.5,
+            "mean_inspection_delay": 23.5,
+            "mean_inspections": 8.0,
+            "mean_makespan": 65.5,
+            "mean_total_tardiness": 76.25,
+            "n_mixes": 4,
+            "total_caught": 10,
+            "total_escaped": 2,
+            "total_latent_defects": 12
+          },
+          "development": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 14.0,
+            "mean_inspections": 7.0,
+            "mean_makespan": 69.0,
+            "mean_total_tardiness": 84.0,
+            "n_mixes": 1,
+            "total_caught": 0,
+            "total_escaped": 0,
+            "total_latent_defects": 0
+          },
+          "family": "rolling_risk_aware",
+          "held_out": {
+            "mean_escaped_per_mix": 0.666666667,
+            "mean_inspection_delay": 26.666666667,
+            "mean_inspections": 8.333333333,
+            "mean_makespan": 64.333333333,
+            "mean_total_tardiness": 73.666666667,
+            "n_mixes": 3,
+            "total_caught": 10,
+            "total_escaped": 2,
+            "total_latent_defects": 12
+          },
+          "parameter": 0.05,
+          "policy": "rolling_risk_aware"
+        },
+        "rolling_mu_0.1": {
+          "all": {
+            "mean_escaped_per_mix": 0.5,
+            "mean_inspection_delay": 21.0,
+            "mean_inspections": 6.75,
+            "mean_makespan": 65.75,
+            "mean_total_tardiness": 76.25,
+            "n_mixes": 4,
+            "total_caught": 10,
+            "total_escaped": 2,
+            "total_latent_defects": 12
+          },
+          "development": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 14.0,
+            "mean_inspections": 7.0,
+            "mean_makespan": 69.0,
+            "mean_total_tardiness": 81.0,
+            "n_mixes": 1,
+            "total_caught": 0,
+            "total_escaped": 0,
+            "total_latent_defects": 0
+          },
+          "family": "rolling_risk_aware",
+          "held_out": {
+            "mean_escaped_per_mix": 0.666666667,
+            "mean_inspection_delay": 23.333333333,
+            "mean_inspections": 6.666666667,
+            "mean_makespan": 64.666666667,
+            "mean_total_tardiness": 74.666666667,
+            "n_mixes": 3,
+            "total_caught": 10,
+            "total_escaped": 2,
+            "total_latent_defects": 12
+          },
+          "parameter": 0.1,
+          "policy": "rolling_risk_aware"
+        },
+        "rolling_mu_0.2": {
+          "all": {
+            "mean_escaped_per_mix": 0.5,
+            "mean_inspection_delay": 20.5,
+            "mean_inspections": 6.5,
+            "mean_makespan": 66.25,
+            "mean_total_tardiness": 75.5,
+            "n_mixes": 4,
+            "total_caught": 10,
+            "total_escaped": 2,
+            "total_latent_defects": 12
+          },
+          "development": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 14.0,
+            "mean_inspections": 7.0,
+            "mean_makespan": 69.0,
+            "mean_total_tardiness": 81.0,
+            "n_mixes": 1,
+            "total_caught": 0,
+            "total_escaped": 0,
+            "total_latent_defects": 0
+          },
+          "family": "rolling_risk_aware",
+          "held_out": {
+            "mean_escaped_per_mix": 0.666666667,
+            "mean_inspection_delay": 22.666666667,
+            "mean_inspections": 6.333333333,
+            "mean_makespan": 65.333333333,
+            "mean_total_tardiness": 73.666666667,
+            "n_mixes": 3,
+            "total_caught": 10,
+            "total_escaped": 2,
+            "total_latent_defects": 12
+          },
+          "parameter": 0.2,
+          "policy": "rolling_risk_aware"
+        },
+        "rolling_mu_0.5": {
+          "all": {
+            "mean_escaped_per_mix": 1.0,
+            "mean_inspection_delay": 17.0,
+            "mean_inspections": 5.5,
+            "mean_makespan": 65.75,
+            "mean_total_tardiness": 75.75,
+            "n_mixes": 4,
+            "total_caught": 8,
+            "total_escaped": 4,
+            "total_latent_defects": 12
+          },
+          "development": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 14.0,
+            "mean_inspections": 7.0,
+            "mean_makespan": 69.0,
+            "mean_total_tardiness": 81.0,
+            "n_mixes": 1,
+            "total_caught": 0,
+            "total_escaped": 0,
+            "total_latent_defects": 0
+          },
+          "family": "rolling_risk_aware",
+          "held_out": {
+            "mean_escaped_per_mix": 1.333333333,
+            "mean_inspection_delay": 18.0,
+            "mean_inspections": 5.0,
+            "mean_makespan": 64.666666667,
+            "mean_total_tardiness": 74.0,
+            "n_mixes": 3,
+            "total_caught": 8,
+            "total_escaped": 4,
+            "total_latent_defects": 12
+          },
+          "parameter": 0.5,
+          "policy": "rolling_risk_aware"
+        },
+        "rolling_mu_1.0": {
+          "all": {
+            "mean_escaped_per_mix": 1.0,
+            "mean_inspection_delay": 17.0,
+            "mean_inspections": 5.5,
+            "mean_makespan": 65.75,
+            "mean_total_tardiness": 75.75,
+            "n_mixes": 4,
+            "total_caught": 8,
+            "total_escaped": 4,
+            "total_latent_defects": 12
+          },
+          "development": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 14.0,
+            "mean_inspections": 7.0,
+            "mean_makespan": 69.0,
+            "mean_total_tardiness": 81.0,
+            "n_mixes": 1,
+            "total_caught": 0,
+            "total_escaped": 0,
+            "total_latent_defects": 0
+          },
+          "family": "rolling_risk_aware",
+          "held_out": {
+            "mean_escaped_per_mix": 1.333333333,
+            "mean_inspection_delay": 18.0,
+            "mean_inspections": 5.0,
+            "mean_makespan": 64.666666667,
+            "mean_total_tardiness": 74.0,
+            "n_mixes": 3,
+            "total_caught": 8,
+            "total_escaped": 4,
+            "total_latent_defects": 12
+          },
+          "parameter": 1.0,
+          "policy": "rolling_risk_aware"
+        },
+        "spt_dispatch": {
+          "all": {
+            "mean_escaped_per_mix": 3.0,
+            "mean_inspection_delay": 0.0,
+            "mean_inspections": 0.0,
+            "mean_makespan": 64.25,
+            "mean_total_tardiness": 72.25,
+            "n_mixes": 4,
+            "total_caught": 0,
+            "total_escaped": 12,
+            "total_latent_defects": 12
+          },
+          "development": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 0.0,
+            "mean_inspections": 0.0,
+            "mean_makespan": 69.0,
+            "mean_total_tardiness": 91.0,
+            "n_mixes": 1,
+            "total_caught": 0,
+            "total_escaped": 0,
+            "total_latent_defects": 0
+          },
+          "family": "spt_dispatch",
+          "held_out": {
+            "mean_escaped_per_mix": 4.0,
+            "mean_inspection_delay": 0.0,
+            "mean_inspections": 0.0,
+            "mean_makespan": 62.666666667,
+            "mean_total_tardiness": 66.0,
+            "n_mixes": 3,
+            "total_caught": 0,
+            "total_escaped": 12,
+            "total_latent_defects": 12
+          },
+          "parameter": null,
+          "policy": "spt_dispatch"
+        }
+      },
+      "matched_budget": {
+        "all": {
+          "budget": 80.0,
+          "families": {
+            "periodic_inspection": {
+              "configs": [
+                {
+                  "config": "periodic_k1",
+                  "mean_escaped_per_mix": 0.0,
+                  "mean_inspections": 9.0,
+                  "mean_total_tardiness": 88.0,
+                  "parameter": 1,
+                  "within_budget": false
+                },
+                {
+                  "config": "periodic_k2",
+                  "mean_escaped_per_mix": 1.5,
+                  "mean_inspections": 5.0,
+                  "mean_total_tardiness": 87.25,
+                  "parameter": 2,
+                  "within_budget": false
+                },
+                {
+                  "config": "periodic_k3",
+                  "mean_escaped_per_mix": 1.75,
+                  "mean_inspections": 3.0,
+                  "mean_total_tardiness": 88.0,
+                  "parameter": 3,
+                  "within_budget": false
+                },
+                {
+                  "config": "periodic_k4",
+                  "mean_escaped_per_mix": 2.25,
+                  "mean_inspections": 3.0,
+                  "mean_total_tardiness": 87.25,
+                  "parameter": 4,
+                  "within_budget": false
+                }
+              ],
+              "lowest_tardiness": {
+                "config": "periodic_k2",
+                "mean_escaped_per_mix": 1.5,
+                "mean_inspections": 5.0,
+                "mean_total_tardiness": 87.25,
+                "parameter": 2,
+                "within_budget": false
+              },
+              "within_budget_best": null
+            },
+            "rolling_risk_aware": {
+              "configs": [
+                {
+                  "config": "rolling_mu_0.0",
+                  "mean_escaped_per_mix": 0.0,
+                  "mean_inspections": 9.0,
+                  "mean_total_tardiness": 88.25,
+                  "parameter": 0.0,
+                  "within_budget": false
+                },
+                {
+                  "config": "rolling_mu_0.02",
+                  "mean_escaped_per_mix": 0.0,
+                  "mean_inspections": 9.0,
+                  "mean_total_tardiness": 88.25,
+                  "parameter": 0.02,
+                  "within_budget": false
+                },
+                {
+                  "config": "rolling_mu_0.05",
+                  "mean_escaped_per_mix": 0.5,
+                  "mean_inspections": 8.0,
+                  "mean_total_tardiness": 76.25,
+                  "parameter": 0.05,
+                  "within_budget": true
+                },
+                {
+                  "config": "rolling_mu_0.1",
+                  "mean_escaped_per_mix": 0.5,
+                  "mean_inspections": 6.75,
+                  "mean_total_tardiness": 76.25,
+                  "parameter": 0.1,
+                  "within_budget": true
+                },
+                {
+                  "config": "rolling_mu_0.2",
+                  "mean_escaped_per_mix": 0.5,
+                  "mean_inspections": 6.5,
+                  "mean_total_tardiness": 75.5,
+                  "parameter": 0.2,
+                  "within_budget": true
+                },
+                {
+                  "config": "rolling_mu_0.5",
+                  "mean_escaped_per_mix": 1.0,
+                  "mean_inspections": 5.5,
+                  "mean_total_tardiness": 75.75,
+                  "parameter": 0.5,
+                  "within_budget": true
+                },
+                {
+                  "config": "rolling_mu_1.0",
+                  "mean_escaped_per_mix": 1.0,
+                  "mean_inspections": 5.5,
+                  "mean_total_tardiness": 75.75,
+                  "parameter": 1.0,
+                  "within_budget": true
+                }
+              ],
+              "lowest_tardiness": {
+                "config": "rolling_mu_0.2",
+                "mean_escaped_per_mix": 0.5,
+                "mean_inspections": 6.5,
+                "mean_total_tardiness": 75.5,
+                "parameter": 0.2,
+                "within_budget": true
+              },
+              "within_budget_best": {
+                "config": "rolling_mu_0.2",
+                "mean_escaped_per_mix": 0.5,
+                "mean_inspections": 6.5,
+                "mean_total_tardiness": 75.5,
+                "parameter": 0.2,
+                "within_budget": true
+              }
+            },
+            "spt_dispatch": {
+              "configs": [
+                {
+                  "config": "spt_dispatch",
+                  "mean_escaped_per_mix": 3.0,
+                  "mean_inspections": 0.0,
+                  "mean_total_tardiness": 72.25,
+                  "parameter": null,
+                  "within_budget": true
+                }
+              ],
+              "lowest_tardiness": {
+                "config": "spt_dispatch",
+                "mean_escaped_per_mix": 3.0,
+                "mean_inspections": 0.0,
+                "mean_total_tardiness": 72.25,
+                "parameter": null,
+                "within_budget": true
+              },
+              "within_budget_best": {
+                "config": "spt_dispatch",
+                "mean_escaped_per_mix": 3.0,
+                "mean_inspections": 0.0,
+                "mean_total_tardiness": 72.25,
+                "parameter": null,
+                "within_budget": true
+              }
+            }
+          }
+        },
+        "held_out": {
+          "budget": 80.0,
+          "families": {
+            "periodic_inspection": {
+              "configs": [
+                {
+                  "config": "periodic_k1",
+                  "mean_escaped_per_mix": 0.0,
+                  "mean_inspections": 9.0,
+                  "mean_total_tardiness": 83.666666667,
+                  "parameter": 1,
+                  "within_budget": false
+                },
+                {
+                  "config": "periodic_k2",
+                  "mean_escaped_per_mix": 2.0,
+                  "mean_inspections": 5.0,
+                  "mean_total_tardiness": 82.666666667,
+                  "parameter": 2,
+                  "within_budget": false
+                },
+                {
+                  "config": "periodic_k3",
+                  "mean_escaped_per_mix": 2.333333333,
+                  "mean_inspections": 3.0,
+                  "mean_total_tardiness": 83.666666667,
+                  "parameter": 3,
+                  "within_budget": false
+                },
+                {
+                  "config": "periodic_k4",
+                  "mean_escaped_per_mix": 3.0,
+                  "mean_inspections": 3.0,
+                  "mean_total_tardiness": 82.666666667,
+                  "parameter": 4,
+                  "within_budget": false
+                }
+              ],
+              "lowest_tardiness": {
+                "config": "periodic_k2",
+                "mean_escaped_per_mix": 2.0,
+                "mean_inspections": 5.0,
+                "mean_total_tardiness": 82.666666667,
+                "parameter": 2,
+                "within_budget": false
+              },
+              "within_budget_best": null
+            },
+            "rolling_risk_aware": {
+              "configs": [
+                {
+                  "config": "rolling_mu_0.0",
+                  "mean_escaped_per_mix": 0.0,
+                  "mean_inspections": 9.0,
+                  "mean_total_tardiness": 87.0,
+                  "parameter": 0.0,
+                  "within_budget": false
+                },
+                {
+                  "config": "rolling_mu_0.02",
+                  "mean_escaped_per_mix": 0.0,
+                  "mean_inspections": 9.0,
+                  "mean_total_tardiness": 87.0,
+                  "parameter": 0.02,
+                  "within_budget": false
+                },
+                {
+                  "config": "rolling_mu_0.05",
+                  "mean_escaped_per_mix": 0.666666667,
+                  "mean_inspections": 8.333333333,
+                  "mean_total_tardiness": 73.666666667,
+                  "parameter": 0.05,
+                  "within_budget": true
+                },
+                {
+                  "config": "rolling_mu_0.1",
+                  "mean_escaped_per_mix": 0.666666667,
+                  "mean_inspections": 6.666666667,
+                  "mean_total_tardiness": 74.666666667,
+                  "parameter": 0.1,
+                  "within_budget": true
+                },
+                {
+                  "config": "rolling_mu_0.2",
+                  "mean_escaped_per_mix": 0.666666667,
+                  "mean_inspections": 6.333333333,
+                  "mean_total_tardiness": 73.666666667,
+                  "parameter": 0.2,
+                  "within_budget": true
+                },
+                {
+                  "config": "rolling_mu_0.5",
+                  "mean_escaped_per_mix": 1.333333333,
+                  "mean_inspections": 5.0,
+                  "mean_total_tardiness": 74.0,
+                  "parameter": 0.5,
+                  "within_budget": true
+                },
+                {
+                  "config": "rolling_mu_1.0",
+                  "mean_escaped_per_mix": 1.333333333,
+                  "mean_inspections": 5.0,
+                  "mean_total_tardiness": 74.0,
+                  "parameter": 1.0,
+                  "within_budget": true
+                }
+              ],
+              "lowest_tardiness": {
+                "config": "rolling_mu_0.05",
+                "mean_escaped_per_mix": 0.666666667,
+                "mean_inspections": 8.333333333,
+                "mean_total_tardiness": 73.666666667,
+                "parameter": 0.05,
+                "within_budget": true
+              },
+              "within_budget_best": {
+                "config": "rolling_mu_0.05",
+                "mean_escaped_per_mix": 0.666666667,
+                "mean_inspections": 8.333333333,
+                "mean_total_tardiness": 73.666666667,
+                "parameter": 0.05,
+                "within_budget": true
+              }
+            },
+            "spt_dispatch": {
+              "configs": [
+                {
+                  "config": "spt_dispatch",
+                  "mean_escaped_per_mix": 4.0,
+                  "mean_inspections": 0.0,
+                  "mean_total_tardiness": 66.0,
+                  "parameter": null,
+                  "within_budget": true
+                }
+              ],
+              "lowest_tardiness": {
+                "config": "spt_dispatch",
+                "mean_escaped_per_mix": 4.0,
+                "mean_inspections": 0.0,
+                "mean_total_tardiness": 66.0,
+                "parameter": null,
+                "within_budget": true
+              },
+              "within_budget_best": {
+                "config": "spt_dispatch",
+                "mean_escaped_per_mix": 4.0,
+                "mean_inspections": 0.0,
+                "mean_total_tardiness": 66.0,
+                "parameter": null,
+                "within_budget": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "independent": {
+      "configs": {
+        "periodic_k1": {
+          "all": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 31.5,
+            "mean_inspections": 9.0,
+            "mean_makespan": 69.0,
+            "mean_total_tardiness": 94.0,
+            "n_mixes": 4,
+            "total_caught": 18,
+            "total_escaped": 0,
+            "total_latent_defects": 18
+          },
+          "development": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 33.0,
+            "mean_inspections": 9.0,
+            "mean_makespan": 74.0,
+            "mean_total_tardiness": 117.0,
+            "n_mixes": 1,
+            "total_caught": 5,
+            "total_escaped": 0,
+            "total_latent_defects": 5
+          },
+          "family": "periodic_inspection",
+          "held_out": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 31.0,
+            "mean_inspections": 9.0,
+            "mean_makespan": 67.333333333,
+            "mean_total_tardiness": 86.333333333,
+            "n_mixes": 3,
+            "total_caught": 13,
+            "total_escaped": 0,
+            "total_latent_defects": 13
+          },
+          "parameter": 1,
+          "policy": "periodic_inspection"
+        },
+        "periodic_k2": {
+          "all": {
+            "mean_escaped_per_mix": 2.25,
+            "mean_inspection_delay": 16.75,
+            "mean_inspections": 5.0,
+            "mean_makespan": 68.5,
+            "mean_total_tardiness": 91.25,
+            "n_mixes": 4,
+            "total_caught": 9,
+            "total_escaped": 9,
+            "total_latent_defects": 18
+          },
+          "development": {
+            "mean_escaped_per_mix": 2.0,
+            "mean_inspection_delay": 19.0,
+            "mean_inspections": 5.0,
+            "mean_makespan": 74.0,
+            "mean_total_tardiness": 117.0,
+            "n_mixes": 1,
+            "total_caught": 3,
+            "total_escaped": 2,
+            "total_latent_defects": 5
+          },
+          "family": "periodic_inspection",
+          "held_out": {
+            "mean_escaped_per_mix": 2.333333333,
+            "mean_inspection_delay": 16.0,
+            "mean_inspections": 5.0,
+            "mean_makespan": 66.666666667,
+            "mean_total_tardiness": 82.666666667,
+            "n_mixes": 3,
+            "total_caught": 6,
+            "total_escaped": 7,
+            "total_latent_defects": 13
+          },
+          "parameter": 2,
+          "policy": "periodic_inspection"
+        },
+        "periodic_k3": {
+          "all": {
+            "mean_escaped_per_mix": 2.5,
+            "mean_inspection_delay": 12.0,
+            "mean_inspections": 3.0,
+            "mean_makespan": 68.5,
+            "mean_total_tardiness": 92.0,
+            "n_mixes": 4,
+            "total_caught": 8,
+            "total_escaped": 10,
+            "total_latent_defects": 18
+          },
+          "development": {
+            "mean_escaped_per_mix": 2.0,
+            "mean_inspection_delay": 15.0,
+            "mean_inspections": 3.0,
+            "mean_makespan": 74.0,
+            "mean_total_tardiness": 117.0,
+            "n_mixes": 1,
+            "total_caught": 3,
+            "total_escaped": 2,
+            "total_latent_defects": 5
+          },
+          "family": "periodic_inspection",
+          "held_out": {
+            "mean_escaped_per_mix": 2.666666667,
+            "mean_inspection_delay": 11.0,
+            "mean_inspections": 3.0,
+            "mean_makespan": 66.666666667,
+            "mean_total_tardiness": 83.666666667,
+            "n_mixes": 3,
+            "total_caught": 5,
+            "total_escaped": 8,
+            "total_latent_defects": 13
+          },
+          "parameter": 3,
+          "policy": "periodic_inspection"
+        },
+        "periodic_k4": {
+          "all": {
+            "mean_escaped_per_mix": 3.0,
+            "mean_inspection_delay": 10.5,
+            "mean_inspections": 3.0,
+            "mean_makespan": 68.5,
+            "mean_total_tardiness": 91.25,
+            "n_mixes": 4,
+            "total_caught": 6,
+            "total_escaped": 12,
+            "total_latent_defects": 18
+          },
+          "development": {
+            "mean_escaped_per_mix": 3.0,
+            "mean_inspection_delay": 12.0,
+            "mean_inspections": 3.0,
+            "mean_makespan": 74.0,
+            "mean_total_tardiness": 117.0,
+            "n_mixes": 1,
+            "total_caught": 2,
+            "total_escaped": 3,
+            "total_latent_defects": 5
+          },
+          "family": "periodic_inspection",
+          "held_out": {
+            "mean_escaped_per_mix": 3.0,
+            "mean_inspection_delay": 10.0,
+            "mean_inspections": 3.0,
+            "mean_makespan": 66.666666667,
+            "mean_total_tardiness": 82.666666667,
+            "n_mixes": 3,
+            "total_caught": 4,
+            "total_escaped": 9,
+            "total_latent_defects": 13
+          },
+          "parameter": 4,
+          "policy": "periodic_inspection"
+        },
+        "rolling_mu_0.0": {
+          "all": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 31.5,
+            "mean_inspections": 9.0,
+            "mean_makespan": 67.75,
+            "mean_total_tardiness": 98.5,
+            "n_mixes": 4,
+            "total_caught": 18,
+            "total_escaped": 0,
+            "total_latent_defects": 18
+          },
+          "development": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 33.0,
+            "mean_inspections": 9.0,
+            "mean_makespan": 71.0,
+            "mean_total_tardiness": 107.0,
+            "n_mixes": 1,
+            "total_caught": 5,
+            "total_escaped": 0,
+            "total_latent_defects": 5
+          },
+          "family": "rolling_risk_aware",
+          "held_out": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 31.0,
+            "mean_inspections": 9.0,
+            "mean_makespan": 66.666666667,
+            "mean_total_tardiness": 95.666666667,
+            "n_mixes": 3,
+            "total_caught": 13,
+            "total_escaped": 0,
+            "total_latent_defects": 13
+          },
+          "parameter": 0.0,
+          "policy": "rolling_risk_aware"
+        },
+        "rolling_mu_0.02": {
+          "all": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 31.5,
+            "mean_inspections": 9.0,
+            "mean_makespan": 67.75,
+            "mean_total_tardiness": 95.75,
+            "n_mixes": 4,
+            "total_caught": 18,
+            "total_escaped": 0,
+            "total_latent_defects": 18
+          },
+          "development": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 33.0,
+            "mean_inspections": 9.0,
+            "mean_makespan": 71.0,
+            "mean_total_tardiness": 102.0,
+            "n_mixes": 1,
+            "total_caught": 5,
+            "total_escaped": 0,
+            "total_latent_defects": 5
+          },
+          "family": "rolling_risk_aware",
+          "held_out": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 31.0,
+            "mean_inspections": 9.0,
+            "mean_makespan": 66.666666667,
+            "mean_total_tardiness": 93.666666667,
+            "n_mixes": 3,
+            "total_caught": 13,
+            "total_escaped": 0,
+            "total_latent_defects": 13
+          },
+          "parameter": 0.02,
+          "policy": "rolling_risk_aware"
+        },
+        "rolling_mu_0.05": {
+          "all": {
+            "mean_escaped_per_mix": 0.5,
+            "mean_inspection_delay": 28.0,
+            "mean_inspections": 8.0,
+            "mean_makespan": 66.5,
+            "mean_total_tardiness": 87.5,
+            "n_mixes": 4,
+            "total_caught": 16,
+            "total_escaped": 2,
+            "total_latent_defects": 18
+          },
+          "development": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 29.0,
+            "mean_inspections": 7.0,
+            "mean_makespan": 70.0,
+            "mean_total_tardiness": 97.0,
+            "n_mixes": 1,
+            "total_caught": 5,
+            "total_escaped": 0,
+            "total_latent_defects": 5
+          },
+          "family": "rolling_risk_aware",
+          "held_out": {
+            "mean_escaped_per_mix": 0.666666667,
+            "mean_inspection_delay": 27.666666667,
+            "mean_inspections": 8.333333333,
+            "mean_makespan": 65.333333333,
+            "mean_total_tardiness": 84.333333333,
+            "n_mixes": 3,
+            "total_caught": 11,
+            "total_escaped": 2,
+            "total_latent_defects": 13
+          },
+          "parameter": 0.05,
+          "policy": "rolling_risk_aware"
+        },
+        "rolling_mu_0.1": {
+          "all": {
+            "mean_escaped_per_mix": 0.75,
+            "mean_inspection_delay": 25.25,
+            "mean_inspections": 7.0,
+            "mean_makespan": 66.5,
+            "mean_total_tardiness": 78.5,
+            "n_mixes": 4,
+            "total_caught": 15,
+            "total_escaped": 3,
+            "total_latent_defects": 18
+          },
+          "development": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 29.0,
+            "mean_inspections": 7.0,
+            "mean_makespan": 70.0,
+            "mean_total_tardiness": 89.0,
+            "n_mixes": 1,
+            "total_caught": 5,
+            "total_escaped": 0,
+            "total_latent_defects": 5
+          },
+          "family": "rolling_risk_aware",
+          "held_out": {
+            "mean_escaped_per_mix": 1.0,
+            "mean_inspection_delay": 24.0,
+            "mean_inspections": 7.0,
+            "mean_makespan": 65.333333333,
+            "mean_total_tardiness": 75.0,
+            "n_mixes": 3,
+            "total_caught": 10,
+            "total_escaped": 3,
+            "total_latent_defects": 13
+          },
+          "parameter": 0.1,
+          "policy": "rolling_risk_aware"
+        },
+        "rolling_mu_0.2": {
+          "all": {
+            "mean_escaped_per_mix": 1.25,
+            "mean_inspection_delay": 22.25,
+            "mean_inspections": 6.25,
+            "mean_makespan": 66.0,
+            "mean_total_tardiness": 73.25,
+            "n_mixes": 4,
+            "total_caught": 13,
+            "total_escaped": 5,
+            "total_latent_defects": 18
+          },
+          "development": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 29.0,
+            "mean_inspections": 7.0,
+            "mean_makespan": 70.0,
+            "mean_total_tardiness": 86.0,
+            "n_mixes": 1,
+            "total_caught": 5,
+            "total_escaped": 0,
+            "total_latent_defects": 5
+          },
+          "family": "rolling_risk_aware",
+          "held_out": {
+            "mean_escaped_per_mix": 1.666666667,
+            "mean_inspection_delay": 20.0,
+            "mean_inspections": 6.0,
+            "mean_makespan": 64.666666667,
+            "mean_total_tardiness": 69.0,
+            "n_mixes": 3,
+            "total_caught": 8,
+            "total_escaped": 5,
+            "total_latent_defects": 13
+          },
+          "parameter": 0.2,
+          "policy": "rolling_risk_aware"
+        },
+        "rolling_mu_0.5": {
+          "all": {
+            "mean_escaped_per_mix": 1.5,
+            "mean_inspection_delay": 20.0,
+            "mean_inspections": 5.5,
+            "mean_makespan": 65.75,
+            "mean_total_tardiness": 73.5,
+            "n_mixes": 4,
+            "total_caught": 12,
+            "total_escaped": 6,
+            "total_latent_defects": 18
+          },
+          "development": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 29.0,
+            "mean_inspections": 7.0,
+            "mean_makespan": 70.0,
+            "mean_total_tardiness": 86.0,
+            "n_mixes": 1,
+            "total_caught": 5,
+            "total_escaped": 0,
+            "total_latent_defects": 5
+          },
+          "family": "rolling_risk_aware",
+          "held_out": {
+            "mean_escaped_per_mix": 2.0,
+            "mean_inspection_delay": 17.0,
+            "mean_inspections": 5.0,
+            "mean_makespan": 64.333333333,
+            "mean_total_tardiness": 69.333333333,
+            "n_mixes": 3,
+            "total_caught": 7,
+            "total_escaped": 6,
+            "total_latent_defects": 13
+          },
+          "parameter": 0.5,
+          "policy": "rolling_risk_aware"
+        },
+        "rolling_mu_1.0": {
+          "all": {
+            "mean_escaped_per_mix": 1.5,
+            "mean_inspection_delay": 20.0,
+            "mean_inspections": 5.5,
+            "mean_makespan": 65.75,
+            "mean_total_tardiness": 73.5,
+            "n_mixes": 4,
+            "total_caught": 12,
+            "total_escaped": 6,
+            "total_latent_defects": 18
+          },
+          "development": {
+            "mean_escaped_per_mix": 0.0,
+            "mean_inspection_delay": 29.0,
+            "mean_inspections": 7.0,
+            "mean_makespan": 70.0,
+            "mean_total_tardiness": 86.0,
+            "n_mixes": 1,
+            "total_caught": 5,
+            "total_escaped": 0,
+            "total_latent_defects": 5
+          },
+          "family": "rolling_risk_aware",
+          "held_out": {
+            "mean_escaped_per_mix": 2.0,
+            "mean_inspection_delay": 17.0,
+            "mean_inspections": 5.0,
+            "mean_makespan": 64.333333333,
+            "mean_total_tardiness": 69.333333333,
+            "n_mixes": 3,
+            "total_caught": 7,
+            "total_escaped": 6,
+            "total_latent_defects": 13
+          },
+          "parameter": 1.0,
+          "policy": "rolling_risk_aware"
+        },
+        "spt_dispatch": {
+          "all": {
+            "mean_escaped_per_mix": 4.5,
+            "mean_inspection_delay": 0.0,
+            "mean_inspections": 0.0,
+            "mean_makespan": 64.25,
+            "mean_total_tardiness": 72.25,
+            "n_mixes": 4,
+            "total_caught": 0,
+            "total_escaped": 18,
+            "total_latent_defects": 18
+          },
+          "development": {
+            "mean_escaped_per_mix": 5.0,
+            "mean_inspection_delay": 0.0,
+            "mean_inspections": 0.0,
+            "mean_makespan": 69.0,
+            "mean_total_tardiness": 91.0,
+            "n_mixes": 1,
+            "total_caught": 0,
+            "total_escaped": 5,
+            "total_latent_defects": 5
+          },
+          "family": "spt_dispatch",
+          "held_out": {
+            "mean_escaped_per_mix": 4.333333333,
+            "mean_inspection_delay": 0.0,
+            "mean_inspections": 0.0,
+            "mean_makespan": 62.666666667,
+            "mean_total_tardiness": 66.0,
+            "n_mixes": 3,
+            "total_caught": 0,
+            "total_escaped": 13,
+            "total_latent_defects": 13
+          },
+          "parameter": null,
+          "policy": "spt_dispatch"
+        }
+      },
+      "matched_budget": {
+        "all": {
+          "budget": 80.0,
+          "families": {
+            "periodic_inspection": {
+              "configs": [
+                {
+                  "config": "periodic_k1",
+                  "mean_escaped_per_mix": 0.0,
+                  "mean_inspections": 9.0,
+                  "mean_total_tardiness": 94.0,
+                  "parameter": 1,
+                  "within_budget": false
+                },
+                {
+                  "config": "periodic_k2",
+                  "mean_escaped_per_mix": 2.25,
+                  "mean_inspections": 5.0,
+                  "mean_total_tardiness": 91.25,
+                  "parameter": 2,
+                  "within_budget": false
+                },
+                {
+                  "config": "periodic_k3",
+                  "mean_escaped_per_mix": 2.5,
+                  "mean_inspections": 3.0,
+                  "mean_total_tardiness": 92.0,
+                  "parameter": 3,
+                  "within_budget": false
+                },
+                {
+                  "config": "periodic_k4",
+                  "mean_escaped_per_mix": 3.0,
+                  "mean_inspections": 3.0,
+                  "mean_total_tardiness": 91.25,
+                  "parameter": 4,
+                  "within_budget": false
+                }
+              ],
+              "lowest_tardiness": {
+                "config": "periodic_k2",
+                "mean_escaped_per_mix": 2.25,
+                "mean_inspections": 5.0,
+                "mean_total_tardiness": 91.25,
+                "parameter": 2,
+                "within_budget": false
+              },
+              "within_budget_best": null
+            },
+            "rolling_risk_aware": {
+              "configs": [
+                {
+                  "config": "rolling_mu_0.0",
+                  "mean_escaped_per_mix": 0.0,
+                  "mean_inspections": 9.0,
+                  "mean_total_tardiness": 98.5,
+                  "parameter": 0.0,
+                  "within_budget": false
+                },
+                {
+                  "config": "rolling_mu_0.02",
+                  "mean_escaped_per_mix": 0.0,
+                  "mean_inspections": 9.0,
+                  "mean_total_tardiness": 95.75,
+                  "parameter": 0.02,
+                  "within_budget": false
+                },
+                {
+                  "config": "rolling_mu_0.05",
+                  "mean_escaped_per_mix": 0.5,
+                  "mean_inspections": 8.0,
+                  "mean_total_tardiness": 87.5,
+                  "parameter": 0.05,
+                  "within_budget": false
+                },
+                {
+                  "config": "rolling_mu_0.1",
+                  "mean_escaped_per_mix": 0.75,
+                  "mean_inspections": 7.0,
+                  "mean_total_tardiness": 78.5,
+                  "parameter": 0.1,
+                  "within_budget": true
+                },
+                {
+                  "config": "rolling_mu_0.2",
+                  "mean_escaped_per_mix": 1.25,
+                  "mean_inspections": 6.25,
+                  "mean_total_tardiness": 73.25,
+                  "parameter": 0.2,
+                  "within_budget": true
+                },
+                {
+                  "config": "rolling_mu_0.5",
+                  "mean_escaped_per_mix": 1.5,
+                  "mean_inspections": 5.5,
+                  "mean_total_tardiness": 73.5,
+                  "parameter": 0.5,
+                  "within_budget": true
+                },
+                {
+                  "config": "rolling_mu_1.0",
+                  "mean_escaped_per_mix": 1.5,
+                  "mean_inspections": 5.5,
+                  "mean_total_tardiness": 73.5,
+                  "parameter": 1.0,
+                  "within_budget": true
+                }
+              ],
+              "lowest_tardiness": {
+                "config": "rolling_mu_0.2",
+                "mean_escaped_per_mix": 1.25,
+                "mean_inspections": 6.25,
+                "mean_total_tardiness": 73.25,
+                "parameter": 0.2,
+                "within_budget": true
+              },
+              "within_budget_best": {
+                "config": "rolling_mu_0.1",
+                "mean_escaped_per_mix": 0.75,
+                "mean_inspections": 7.0,
+                "mean_total_tardiness": 78.5,
+                "parameter": 0.1,
+                "within_budget": true
+              }
+            },
+            "spt_dispatch": {
+              "configs": [
+                {
+                  "config": "spt_dispatch",
+                  "mean_escaped_per_mix": 4.5,
+                  "mean_inspections": 0.0,
+                  "mean_total_tardiness": 72.25,
+                  "parameter": null,
+                  "within_budget": true
+                }
+              ],
+              "lowest_tardiness": {
+                "config": "spt_dispatch",
+                "mean_escaped_per_mix": 4.5,
+                "mean_inspections": 0.0,
+                "mean_total_tardiness": 72.25,
+                "parameter": null,
+                "within_budget": true
+              },
+              "within_budget_best": {
+                "config": "spt_dispatch",
+                "mean_escaped_per_mix": 4.5,
+                "mean_inspections": 0.0,
+                "mean_total_tardiness": 72.25,
+                "parameter": null,
+                "within_budget": true
+              }
+            }
+          }
+        },
+        "held_out": {
+          "budget": 80.0,
+          "families": {
+            "periodic_inspection": {
+              "configs": [
+                {
+                  "config": "periodic_k1",
+                  "mean_escaped_per_mix": 0.0,
+                  "mean_inspections": 9.0,
+                  "mean_total_tardiness": 86.333333333,
+                  "parameter": 1,
+                  "within_budget": false
+                },
+                {
+                  "config": "periodic_k2",
+                  "mean_escaped_per_mix": 2.333333333,
+                  "mean_inspections": 5.0,
+                  "mean_total_tardiness": 82.666666667,
+                  "parameter": 2,
+                  "within_budget": false
+                },
+                {
+                  "config": "periodic_k3",
+                  "mean_escaped_per_mix": 2.666666667,
+                  "mean_inspections": 3.0,
+                  "mean_total_tardiness": 83.666666667,
+                  "parameter": 3,
+                  "within_budget": false
+                },
+                {
+                  "config": "periodic_k4",
+                  "mean_escaped_per_mix": 3.0,
+                  "mean_inspections": 3.0,
+                  "mean_total_tardiness": 82.666666667,
+                  "parameter": 4,
+                  "within_budget": false
+                }
+              ],
+              "lowest_tardiness": {
+                "config": "periodic_k2",
+                "mean_escaped_per_mix": 2.333333333,
+                "mean_inspections": 5.0,
+                "mean_total_tardiness": 82.666666667,
+                "parameter": 2,
+                "within_budget": false
+              },
+              "within_budget_best": null
+            },
+            "rolling_risk_aware": {
+              "configs": [
+                {
+                  "config": "rolling_mu_0.0",
+                  "mean_escaped_per_mix": 0.0,
+                  "mean_inspections": 9.0,
+                  "mean_total_tardiness": 95.666666667,
+                  "parameter": 0.0,
+                  "within_budget": false
+                },
+                {
+                  "config": "rolling_mu_0.02",
+                  "mean_escaped_per_mix": 0.0,
+                  "mean_inspections": 9.0,
+                  "mean_total_tardiness": 93.666666667,
+                  "parameter": 0.02,
+                  "within_budget": false
+                },
+                {
+                  "config": "rolling_mu_0.05",
+                  "mean_escaped_per_mix": 0.666666667,
+                  "mean_inspections": 8.333333333,
+                  "mean_total_tardiness": 84.333333333,
+                  "parameter": 0.05,
+                  "within_budget": false
+                },
+                {
+                  "config": "rolling_mu_0.1",
+                  "mean_escaped_per_mix": 1.0,
+                  "mean_inspections": 7.0,
+                  "mean_total_tardiness": 75.0,
+                  "parameter": 0.1,
+                  "within_budget": true
+                },
+                {
+                  "config": "rolling_mu_0.2",
+                  "mean_escaped_per_mix": 1.666666667,
+                  "mean_inspections": 6.0,
+                  "mean_total_tardiness": 69.0,
+                  "parameter": 0.2,
+                  "within_budget": true
+                },
+                {
+                  "config": "rolling_mu_0.5",
+                  "mean_escaped_per_mix": 2.0,
+                  "mean_inspections": 5.0,
+                  "mean_total_tardiness": 69.333333333,
+                  "parameter": 0.5,
+                  "within_budget": true
+                },
+                {
+                  "config": "rolling_mu_1.0",
+                  "mean_escaped_per_mix": 2.0,
+                  "mean_inspections": 5.0,
+                  "mean_total_tardiness": 69.333333333,
+                  "parameter": 1.0,
+                  "within_budget": true
+                }
+              ],
+              "lowest_tardiness": {
+                "config": "rolling_mu_0.2",
+                "mean_escaped_per_mix": 1.666666667,
+                "mean_inspections": 6.0,
+                "mean_total_tardiness": 69.0,
+                "parameter": 0.2,
+                "within_budget": true
+              },
+              "within_budget_best": {
+                "config": "rolling_mu_0.1",
+                "mean_escaped_per_mix": 1.0,
+                "mean_inspections": 7.0,
+                "mean_total_tardiness": 75.0,
+                "parameter": 0.1,
+                "within_budget": true
+              }
+            },
+            "spt_dispatch": {
+              "configs": [
+                {
+                  "config": "spt_dispatch",
+                  "mean_escaped_per_mix": 4.333333333,
+                  "mean_inspections": 0.0,
+                  "mean_total_tardiness": 66.0,
+                  "parameter": null,
+                  "within_budget": true
+                }
+              ],
+              "lowest_tardiness": {
+                "config": "spt_dispatch",
+                "mean_escaped_per_mix": 4.333333333,
+                "mean_inspections": 0.0,
+                "mean_total_tardiness": 66.0,
+                "parameter": null,
+                "within_budget": true
+              },
+              "within_budget_best": {
+                "config": "spt_dispatch",
+                "mean_escaped_per_mix": 4.333333333,
+                "mean_inspections": 0.0,
+                "mean_total_tardiness": 66.0,
+                "parameter": null,
+                "within_budget": true
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "gate_checks": {
+    "all_schedules_feasible": true,
+    "correlated_defect_sensitivity_present": true,
+    "matched_faults_on_known_trial": true,
+    "matched_latent_faults_across_policies": true,
+    "matched_tardiness_comparison_computed": true,
+    "pilot_gate_satisfied": true,
+    "rows": 96,
+    "scenarios": [
+      "independent",
+      "batch_correlated"
+    ],
+    "tardiness_budget": 80.0,
+    "two_feasible_schedules_replayed": true,
+    "within_budget_candidates_exist": true
+  },
+  "known_schedule_checks": {
+    "matched_faults_on_known_trial": true,
+    "mix": 0,
+    "replay_matches_recorded": true,
+    "scenario": "independent",
+    "schedules": {
+      "periodic_k2": {
+        "caught": 3,
+        "escaped": 2,
+        "feasible": true,
+        "inspected_jobs": [
+          0,
+          1,
+          4,
+          5,
+          8
+        ],
+        "inspections": 5,
+        "latent_defects": 5,
+        "makespan": 74.0,
+        "order": [
+          4,
+          3,
+          0,
+          7,
+          8,
+          6,
+          1,
+          2,
+          5
+        ],
+        "total_tardiness": 117.0
+      },
+      "spt_dispatch": {
+        "caught": 0,
+        "escaped": 5,
+        "feasible": true,
+        "inspected_jobs": [],
+        "inspections": 0,
+        "latent_defects": 5,
+        "makespan": 69.0,
+        "order": [
+          4,
+          3,
+          0,
+          7,
+          8,
+          6,
+          1,
+          2,
+          5
+        ],
+        "total_tardiness": 91.0
+      }
+    },
+    "trial": "pinned synthetic flow-shop mix 0 with independent latent defects",
+    "two_schedules_feasible": true
+  },
+  "schema": "manufacturing-pilot-analysis/v1",
+  "unit_of_analysis": "synthetic 9-job two-machine flow-shop schedule (4 mixes x 2 defect scenarios x 12 policy configurations = 96 rows)"
+}

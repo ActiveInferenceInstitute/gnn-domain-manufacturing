@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-22",
+  "defect_process": {
+    "batch_risk_rotation": [
+      0.15,
+      0.5,
+      0.8
+    ],
+    "certificate": "instance.json contains job/batch draws and the latent defect vector for both scenarios for every mix",
+    "description": "Latent defects live only in defect_process; processing times and due dates do not depend on latent faults, and every policy receives identical latent faults per (mix, scenario).",
+    "scenarios": {
+      "batch_correlated": "single batch uniform draw < batch risk flags the whole batch; matched marginal risk and stronger within-batch correlation",
+      "independent": "job uniform draw < its batch risk; named supplier batch risk applies per job"
+    },
+    "separate_layer": true
+  },
+  "gate_checks": "small pinned instance replays at least two feasible schedules, all schedules independently validated, matched latent faults across all policies, and escaped defects compared within the predefined tardiness budget; deterministic replay.",
+  "inspection_model": {
+    "inspection_time": 2.0,
+    "rework_time": 3.0,
+    "station": "single inspection/rework station between M1 and M2; inspected defective jobs are caught and incur rework time; uninspected defective jobs escape",
+    "tardiness": "sum over jobs of max(0, C2_job - due_job)"
+  },
+  "limitations": [
+    "Synthetic 9-job two-machine permutation flow shop; no public job-shop benchmark instance was downloaded.",
+    "Only two machines and a single inspection station; no parallel stations, multi-stage rework or due-date quoting dynamics.",
+    "Batch risk prior is shared across batches in the policy; outcomes are noiseless inspections of the latent fault status.",
+    "Four job mixes (one development, three held out); no measured defect/rework records and no real quality-effect claim.",
+    "Inspection decisions are deterministic one-step rollouts; correlated-defect scenario is an all-or-none batch flag."
+  ],
+  "matched_tardiness_budget": {
+    "mean_total_tardiness_per_mix": 80.0,
+    "rule": "For each scenario and split (all 4 mixes, and held-out mixes 1-3), configurations with mean total tardiness <= budget are eligible and the best within-budget configuration per family minimizes mean escaped defects per mix (tie-break lower tardiness, then config name)."
+  },
+  "pinned_instance": {
+    "batch_size": 3,
+    "batches_per_mix": 3,
+    "development_mix": 0,
+    "due_formula": "round(2.2 * mean(p1+p2) + 0.6*(p1+p2) + uniform(-3,3)); pinned in instance.json",
+    "held_out_mixes": [
+      1,
+      2,
+      3
+    ],
+    "job_shop_benchmark_note": "No public job-shop benchmark file was downloaded; this is a disclosed synthetic pinned flow-shop instance with named batch IDs.",
+    "jobs_per_mix": 9,
+    "mixes": 4,
+    "p1_range": [
+      2,
+      8
+    ],
+    "p2_range": [
+      3,
+      9
+    ],
+    "processing_time_fields": "p1, p2, due (synthetic pinned two-machine flow shop)",
+    "seed_base": 21000
+  },
+  "policies": {
+    "periodic_inspection": "SPT order; inspect every k-th job starting at position 0 for k in [1, 2, 3, 4]",
+    "rolling_risk_aware": "deterministic rollout: at each step choose next job and inspect flag minimizing expected escaped risk (batch posterior) + mu * tardiness of prefix + SPT remainder; mu in [0.0, 0.02, 0.05, 0.1, 0.2, 0.5, 1.0]; prior 0.25 strength 2.0; inspection outcome reveals batch defect status and updates posterior",
+    "spt_dispatch": "SPT order by (p1+p2, p1, id); no inspection"
+  },
+  "release_boundary": "Local exploratory synthetic two-machine flow-shop pilot only. No remote writes, publication, merge or deposit. No real quality-effect or factory performance claim. Synthetic quality layer is kept separate from pinned processing times.",
+  "schema": "manufacturing-pilot-protocol/v1",
+  "study": "Deferred Study 21: Manufacturing and quality control"
+}

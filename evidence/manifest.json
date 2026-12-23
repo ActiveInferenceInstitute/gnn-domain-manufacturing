@@ -1,0 +1,34 @@
+{
+  "code_files": {
+    "manufacturing_study/__init__.py": "cab1bd19e33598bb26df014dd54be8e7bee1eb56486f8e2e962f3089733f3de1",
+    "manufacturing_study/core.py": "d1285757e2eeff5d9383b8871c8e3fda8afe6032ddf09f1366452956a7223eae",
+    "manufacturing_study/study.py": "8c644fe8e8ab727a6b12f8b1558ac5cc85cb6f4aa820d65ecff2f180268d5ff4",
+    "run.sh": "6d4f2c96ad5261d9cf731a96e9d10bda93449f47ebdc439cbf134314358801b0",
+    "tests/test_core.py": "45ec4043c245ffd4377ff05280d9e2e426582bbcc1c6f39aefb7b25074f89ee5",
+    "tests/test_study.py": "4d234c75ba6ff4d8400c7fb2366a75509019f91ef2c7d98f73e47d26af212519"
+  },
+  "created_by": "manufacturing_study.study",
+  "evidence_files": {
+    "analysis.json": {
+      "bytes": 54447,
+      "sha256": "5ad430a0a0630c1970455a762f6aa76bd01e7a2795d44c41aa9b5de1195b6e0e"
+    },
+    "instance.json": {
+      "bytes": 15563,
+      "sha256": "be292b8e11e59017d67a8acf0505c40b09d3fe71bdfe2832beeea92ea739b31d"
+    },
+    "protocol.json": {
+      "bytes": 3867,
+      "sha256": "253cae10c4d93f840b2fcf21f361c3ced6e6cc27f3ae703d3f471d1e514cab5a"
+    },
+    "report.md": {
+      "bytes": 4494,
+      "sha256": "c8cbf10905f919a37fe1cb63cebb76d56ebc89f4548e52e71c34e452496125ba"
+    },
+    "schedule-results.json": {
+      "bytes": 68786,
+      "sha256": "0cc2de998c84a78be5aec19c6cd6d7096725c87b9b4dd74a116e6019a17683f9"
+    }
+  },
+  "schema": "manufacturing-manifest/v1"
+}

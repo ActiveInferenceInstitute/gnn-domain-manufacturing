@@ -1,0 +1,33 @@
+paper:
+  title: "Manufacturing and quality control: where is an inspection worth the delay?"
+  cover:
+    image: docs/manuscript/figures/cover.png
+    alt: "Graphical abstract. Where is an inspection worth the delay?. Gate passes: 96 rows all feasible; matched latent faults across all Predefined budget: mean total tardiness per mix ≤ 80.0. Independent, all 4 mixes: SPT 72.25 tardiness / 4.50 escaped per mix. Scope: Publish paired schedules sharing identical latent faults. The synthetic quality layer must stay separate from the benchmark’s processing times. Check sensitivity to correlated defects."
+  frontmatter:
+  - 00a_plate.md
+  - 00b_plate.md
+  - 00c_plate.md
+  - 00d_plate.md
+authors:
+- name: Daniel Ari Friedman
+  affiliation: Active Inference Institute
+  email: daniel@activeinference.institute
+  orcid: 0000-0001-6232-9096
+publication:
+  release_status: unreleased
+metadata:
+  language: en
+manuscript_dir: docs/manuscript
+rendering:
+  section_breaks: false
+  figure_height_fraction: 0.59
+  front_matter_figure_height_fraction: 0.64
+  cover_height_fraction: 0.51
+  include_date: false
+render:
+  formats:
+    pdf: true
+    html: true
+    slides: false
+    docx: false
+    epub: false
