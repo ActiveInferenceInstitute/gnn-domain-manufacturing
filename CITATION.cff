@@ -65,6 +65,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25580538
     description: "Concept DOI for the preprint series"
+  - type: url
+    value: https://www.alphaxiv.org/abs/2612.manufacturing-quality-inspection-delay
+    description: alphaXiv AI Track discussion page
 preferred-citation:
   type: unpublished
   title: "Manufacturing and quality control: where is an inspection worth the delay?"

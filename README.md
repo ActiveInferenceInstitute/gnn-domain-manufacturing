@@ -4,7 +4,7 @@
 
 Daniel Ari Friedman · Active Inference Institute · [daniel@activeinference.institute](mailto:daniel@activeinference.institute)
 
-**Preprint** · [DOI 10.5281/zenodo.25580539](https://doi.org/10.5281/zenodo.25580539) · [Concept DOI 10.5281/zenodo.25580538](https://doi.org/10.5281/zenodo.25580538) · [Zenodo record 25580539](https://zenodo.org/records/25580539) · [Source release v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-manufacturing/releases/tag/v2026.12.23) · [Offline HTML](paper/gnn-domain-manufacturing.html) · [Source on main](https://github.com/ActiveInferenceInstitute/gnn-domain-manufacturing/tree/main)
+**Preprint** · [DOI 10.5281/zenodo.25580539](https://doi.org/10.5281/zenodo.25580539) · [Concept DOI 10.5281/zenodo.25580538](https://doi.org/10.5281/zenodo.25580538) · [Zenodo record 25580539](https://zenodo.org/records/25580539) · [alphaXiv AI Track discussion](https://www.alphaxiv.org/abs/2612.manufacturing-quality-inspection-delay) · [Source release v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-manufacturing/releases/tag/v2026.12.23) · [Offline HTML](paper/gnn-domain-manufacturing.html) · [Source on main](https://github.com/ActiveInferenceInstitute/gnn-domain-manufacturing/tree/main)
 
 **Status: published research preprint; DOI [10.5281/zenodo.25580539](https://doi.org/10.5281/zenodo.25580539) · Source release [v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-manufacturing/tree/v2026.12.23).** Publication-ready manuscript for Manufacturing and quality control in the Active Inference Institute GNN domain series, with the verified pilot code, pinned evidence, tests, historical receipt, six-chapter manuscript and tracked PDF, HTML and offline receipt.
 
