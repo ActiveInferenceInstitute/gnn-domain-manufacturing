@@ -1,4 +1,9 @@
 {
+  "alphaxiv": {
+    "slug": "2612.manufacturing-quality-inspection-delay",
+    "track": "ai",
+    "url": "https://www.alphaxiv.org/abs/2612.manufacturing-quality-inspection-delay"
+  },
   "alt": "Graphical abstract. Where is an inspection worth the delay?. Gate passes: 96 rows all feasible; matched latent faults across all Predefined budget: mean total tardiness per mix ≤ 80.0. Independent, all 4 mixes: SPT 72.25 tardiness / 4.50 escaped per mix. Scope: Publish paired schedules sharing identical latent faults. The synthetic quality layer must stay separate from the benchmark’s processing times. Check sensitivity to correlated defects.",
   "category": "Industrial operations",
   "components": {
